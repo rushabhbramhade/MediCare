@@ -35,3 +35,7 @@ Thumbs.db
 
 # Docker local data (if a bind mount is used instead of a named volume)
 .docker-data/
+
+# Local tool artifacts and uploaded files
+.gstack/
+apps/api/storage/

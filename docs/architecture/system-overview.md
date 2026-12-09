@@ -69,4 +69,4 @@ pnpm dev                 # web + API (Turborepo)
 pnpm dev:ai              # AI service, separate terminal (uv)
 ```
 
-See the root `README.md` for the full command list and known gaps.
+See the root `medicare-readme.md` for the full command list and known gaps.
